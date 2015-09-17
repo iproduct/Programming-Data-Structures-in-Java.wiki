@@ -1,3 +1,3 @@
-== Multi-Agent Systems & Social Robotics ==
+== Programming Data Structures in Java ==
 
 IMPORTANT: All course participants should register with valid e-mail in [https://docs.google.com/spreadsheets/d/1iYiLOqrlU4WXZyxFagFeXCY-MEdkhymvstqng518M70/edit?usp=sharing Shared document in GoogleDocs].
