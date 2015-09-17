@@ -1,3 +1,7 @@
 == Programming Data Structures in Java ==
 
 IMPORTANT: All course participants should register with valid e-mail in [https://docs.google.com/spreadsheets/d/1iYiLOqrlU4WXZyxFagFeXCY-MEdkhymvstqng518M70/edit?usp=sharing Shared document in GoogleDocs].
+
+=== Main Learning Resources: ===
+# Thinking in Java - 3rd edition, Bruce Eckel - [http://www.mindviewinc.com/Books/TIJ/]
+# Thinking in Java - 4th edition, Bruce Eckel - [http://www.mindviewinc.com/Books/TIJ4/]
