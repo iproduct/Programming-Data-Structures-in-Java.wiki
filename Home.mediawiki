@@ -5,3 +5,7 @@ IMPORTANT: All course participants should register with valid e-mail in [https:/
 === Main Learning Resources/Textbooks: ===
 # Thinking in Java - 3rd edition, Bruce Eckel - [http://www.mindviewinc.com/Books/TIJ/]
 # Thinking in Java - 4th edition, Bruce Eckel - [http://www.mindviewinc.com/Books/TIJ4/]
+# Въведение в програмирането с Java, С. Наков и колектив - [http://www.introprogramming.info/intro-java-book/]
+# Open Data Structures (in Java), Pat Morin - [http://opendatastructures.org/ods-java.pdf]
+# Java Data, Particle - [http://www.theparticle.com/javadata2.html]
+# Oracle Java tutorials - [https://docs.oracle.com/javase/tutorial/index.html]
