@@ -52,22 +52,22 @@
 |-
 |9
 |Създаване на графичен потребителски интерфейс. Моделиране и програмна реализация на потребителския интерфейс с ''Eclipse WindowBuilder плъгин'' с използване на вътрешни и анонимни класове за обработка на събития.
-|TIJ3 - Ch14 : Creating Windows & Applets; [https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/gui/LabyrinthView.java LabyrinthView.java - event methods]
+|TIJ3 - Ch14 : Creating Windows & Applets; [https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/gui/LabyrinthView.java LabyrinthView.java]
 
 |-
 |10
 |Низове, символи и регулярни изрази- класове String, Character, StringBuilder и StringTokenizer. 
-|
+|TIJ4 - Chapter: Strings
 
 |-
 |11
 |Създаване на шаблони и обработка на регулярни изрази class Pattern, class Matcher. Проверка за валидност на потребителския вход.
-|
+|TIJ4 - Chapter: Strings : Regular expressions
 
 |-
 |12
 |Програмна реализация на типични алгоритми за сортиране. Алгоритми и програмна реализация на методи за сортиране- selection, insertion и  counting сортиране. Оценки за ефективността на алгоритми  за сортиране.
-|
+|JD - Chapter: Sorting; JD - Chapter: Sorting using Quicksort; ODS: Ch. 1.5:  Correctness, Time Complexity, and Space Complexity, Ch. 11.2.1: Counting Sort, 11.1.2: Quicksort
 
 |-
 |13
