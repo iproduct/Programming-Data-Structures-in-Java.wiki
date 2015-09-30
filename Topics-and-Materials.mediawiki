@@ -21,12 +21,12 @@
 |-
 |3
 |Побитови операции в Java-  оператори за по битови AND, OR, right shift, left shift, complement exclusive OR . Дефиниция  и основни приложения, алгоритми.
-|
+|TIJ3 - Ch3 : Controlling Program Flow
 
 |-
 |4
 |Вътрешни и анонимни класове- синтаксис и приложения. public и private конструктори, скриване на source кода на  приложението
-|
+|TIJ3 - Ch8 : Interfaces & Inner Classes : Inner classes; TIJ3 - Ch5 : Hiding the Implementation
 
 |-
 |5
