@@ -42,12 +42,12 @@
 |-
 |7
 |Ламбда изрази. Синтаксис и примери за приложения. Сравнение с анонимни класове.
-|OJT: [https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html Lambda Expressions]
+|OJT - [https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html Lambda Expressions]
 
 |-
 |8
 |Функционални интерфейси. Въведение към сродени типове (generics). Стандартни функционални интерфейс и приложенията им. Рефериране на методи. 
-|OJT: [https://docs.oracle.com/javase/tutorial/java/javaOO/methodreferences.html Method References]; [https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/model/Labyrinth.java Labyrinth.java - method ''printStatistics()'']; [https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/gui/LabyrinthView.java LabyrinthView.java - event methods]
+|OJT - [https://docs.oracle.com/javase/tutorial/java/javaOO/methodreferences.html Method References]; [https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/model/Labyrinth.java Labyrinth.java - method ''printStatistics()'']; [https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/gui/LabyrinthView.java LabyrinthView.java - event methods]
 
 |-
 |9
@@ -67,7 +67,9 @@
 |-
 |12
 |Програмна реализация на типични алгоритми за сортиране. Алгоритми и програмна реализация на методи за сортиране- selection, insertion и  counting сортиране. Оценки за ефективността на алгоритми  за сортиране.
-|JD - Chapter: Sorting; JD - Chapter: Sorting using Quicksort; <br>ODS - 1.5:  Correctness, Time Complexity, and Space Complexity; 11.2.1: Counting Sort; 11.1.2: Quicksort; <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/simple_examples/src/sorting/SimpleSortingDemo.java SimpleSortingDemo.java]
+|JD - Chapter: Sorting; JD - Chapter: Sorting using Quicksort; 
+<br>ODS - 1.5:  Correctness, Time Complexity, and Space Complexity; 11.2.1: Counting Sort; 11.1.2: Quicksort; <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/simple_examples/src/sorting/SimpleSortingDemo.java SimpleSortingDemo.java];
+<br>Глава 19. Структури от данни – съпоставка и препоръки: Сложност на алгоритъм
 
 |-
 |13
@@ -172,36 +174,44 @@ IPJ - Глава 17. Дървета и графи: Дървета;
 |-
 |30
 |Пораждане на методи (generics).  Пораждащи методи- приложения и особености при компилиране. Презареждане (overloading) на пораждащ метод.
-|
+|OJT - [https://docs.oracle.com/javase/tutorial/java/generics/ Lesson: Generics (Updated)]
+<br>TIJ4 - Chapter: Generics
 
 |-
 |31
 |Пораждане на  класове (generics). Първичен (raw) вид на пораждащ клас. Шаблони (неявни аргументи, wildcards) за тип в методи които използват аргументи. 
-|
+|OJT - [https://docs.oracle.com/javase/tutorial/java/generics/ Lesson: Generics (Updated)]
+<br>TIJ4 - Chapter: Generics
+
 
 |-
 |32
 |Приложения на параметризирани класове и методи. Основни операции върху двоично дърво. Heap, Priority queue и  HeapSort - алгоритми и програмна реализация с параметри за тип.
-|
+|ODS - Ch.10: Heaps;
+<br>Глава 19. Структури от данни – съпоставка и препоръки: Приоритетна опашка (PriorityQueue);
+<br>ODS - Ch.10: Graphs: 11.1.3 Heap Sort
 
 |-
 |33
 |Съвъкупности от данни  (collections). Клас Arrays, interface Collection и class Collections.  Използване на интерфейс  Iterator.  Примери за списъци-  ArrayList , LinkedList  и Vector. 
-|
+|TIJ3 - Ch.11: Collections of Objects
+<br>TIJ4 - Chapter: Holding Your Objects
 
 |-
 |34
 |Структури от данни- множества (Set)  и карти (Map)  и приложения. 
-|
+|TIJ3 - Ch.11: Collections of Objects
+<br>TIJ4 - Chapter: Holding Your Objects
 
 |-
 |35
 |Алгоритми и програмна реализация използващи съвъкупности от данни- sort, shuffle, reverse, fill, copy, max, min, binarySearch, frequency  и други.
-|
+|TIJ3 - Ch.11: Collections of Objects
+<br>TIJ4 - Chapter: Holding Your Objects
 
 |-
 |36
 |Streams приложен потребителски интерфейс за изпълнение на сложни операции към колекции от данни с методите на функционалното програмиране. Основни междинни и крайни операции. Приложение с Ламбда изрази при филтриране, проектиране, сортиран и редуциране, изпълнение на статистически операции.
-|
+|OJT - [https://docs.oracle.com/javase/tutorial/collections/streams/ Lesson: Aggregate Operations]
 
 |}
