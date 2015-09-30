@@ -26,7 +26,7 @@
 |-
 |4
 |Вътрешни и анонимни класове- синтаксис и приложения. public и private конструктори, скриване на source кода на  приложението
-|TIJ3 - Ch8 : Interfaces & Inner Classes : Inner classes; TIJ3 - Ch5 : Hiding the Implementation
+|TIJ3 - Ch8 : Interfaces & Inner Classes : Inner classes;<br> TIJ3 - Ch5 : Hiding the Implementation
 
 |-
 |5
@@ -96,8 +96,8 @@
 
 |-
 |18
-|Файлове с произволен достъп. Примери за приложение на MVC модела обработка на файл с произволен достъп- методи за четене и писане, метод seek(). Решение на задачата за обработка на транзакции с използване на MVC модела
-|
+|Файлове с произволен достъп. Oбработка на файл с произволен достъп- методи за четене и писане, метод seek().
+|TIJ3 - Ch12 : The Java I/O System : Typical uses of I/O streams : 6. Reading/writing random access files
 
 |-
 |19
