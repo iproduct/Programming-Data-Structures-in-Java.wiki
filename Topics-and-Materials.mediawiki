@@ -92,7 +92,7 @@
 |-
 |17
 |Model- View- Controller  модел за изграждане на приложения. Примери за приложение на MVC модела при обработка на файл със сериализиране на обекти. 
-|
+|Wikipedia - [https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller Model–view–controller]; TIJ3 - Ch14 : Creating Windows & Applets; [https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/wumpus_game wumpus_game MVC project]
 
 |-
 |18
