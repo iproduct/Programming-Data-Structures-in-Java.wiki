@@ -31,12 +31,13 @@
 |-
 |5
 |Обработка на събития с вътрешни и анонимни класове (closure , callback конструкции)
-|
+|TIJ3 - Ch14 : Creating Windows & Applets : The Swing event model
 
 |-
 |6
 |Програмиране на събития с използване на вътрешни и анонимни класове. Обработка на събития породени от мишка и клавиатура. 
-|
+|TIJ3 - Ch14 : Creating Windows & Applets : The Swing event model; [https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/wumpus_game wumpus_game project]
+
 
 |-
 |7
