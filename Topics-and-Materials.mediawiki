@@ -102,12 +102,12 @@
 |-
 |19
 |Структури от данни. Класове за представяне на примитивни данни- autoboxing /auto- unboxing. Рекурсивно дефинирани класове. Динамично заделяне на памет. 
-|
+|TIJ3 - Ch2 :Everything is an Object; <br>TIJ3 - Ch12 : The Java I/O System : Object serialization : Worm.java
 
 |-
 |20
 |Класически типове данни- свързани списъци (linked lists) Видове. Дефиниция
-|
+|ODS - Chapter 3: Linked Lists; <br>IPJ - Глава 16. Линейни структури от данни; <br>JD - Chapter: Linked Lists
 
 |-
 |21
