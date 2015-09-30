@@ -107,7 +107,7 @@
 |-
 |20
 |Класически типове данни- свързани списъци (linked lists) Видове. Дефиниция
-|ODS - Chapter 3: Linked Lists; <br>IPJ - Глава 16. Линейни структури от данни; <br>JD - Chapter: Linked Lists
+|IPJ - Глава 16. Линейни структури от данни; <br> ODS - Chapter 3: Linked Lists; <br>JD - Chapter: Linked Lists
 
 |-
 |21
