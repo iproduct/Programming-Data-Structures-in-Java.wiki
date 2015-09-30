@@ -112,17 +112,17 @@
 |-
 |21
 |Свързани списъци- типични алгоритми и програмна реализация
-|
+|IPJ - Глава 16. Линейни структури от данни; <br> ODS - Chapter 3: Linked Lists; <br>JD - Chapter: Linked Lists
 
 |-
 |22
-|Класически типове данни- стек (stack) Видове,. Дефиниция
-|
+|Класически типове данни- стек (stack) Видове. Дефиниция
+|IPJ - Глава 16. Линейни структури от данни: Стек; <br>ODS - Ch.2.1: ArrayStack: Fast Stack Operations Using an Array; <br>JD - Chapter: Array Stack
 
 |-
 |23
-|Рекурсия. Примери за илюстриране на концепцията. Рекурсия и стек на извиканите методи. Рекурсия и итерация. Рекурсивно връщане (backtracking). Приложения на рекурсия- алгоритми за сортиране сортиране- selection, insertion и merge  , свързани списъци, бинарни дървета.
-|
+|Рекурсия. Примери за илюстриране на концепцията. Рекурсия и стек на извиканите методи. Рекурсия и итерация. Рекурсивно връщане (backtracking). Приложения на рекурсия- алгоритми за сортиране сортиране- quick sort.
+|IPJ - Глава 2. Примитивни типове и променливи; <br>IPJ - Глава 10. Рекурсия; <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/simple_examples/src/sorting/SimpleSortingDemo.java SimpleSortingDemo.java - Quicksort]
 
 |-
 |24
