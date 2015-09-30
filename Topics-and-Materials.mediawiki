@@ -47,7 +47,8 @@
 |-
 |8
 |Функционални интерфейси. Въведение към сродени типове (generics). Стандартни функционални интерфейс и приложенията им. Рефериране на методи. 
-|OJT - [https://docs.oracle.com/javase/tutorial/java/javaOO/methodreferences.html Method References]; [https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/model/Labyrinth.java Labyrinth.java - method ''printStatistics()'']; [https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/gui/LabyrinthView.java LabyrinthView.java - event methods]
+|OJT - [https://docs.oracle.com/javase/tutorial/java/javaOO/methodreferences.html Method References]; <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/model/Labyrinth.java Labyrinth.java - method ''printStatistics()'']; 
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/gui/LabyrinthView.java LabyrinthView.java - event methods]
 
 |-
 |9
@@ -213,5 +214,6 @@ IPJ - Глава 17. Дървета и графи: Дървета;
 |36
 |Streams приложен потребителски интерфейс за изпълнение на сложни операции към колекции от данни с методите на функционалното програмиране. Основни междинни и крайни операции. Приложение с Ламбда изрази при филтриране, проектиране, сортиран и редуциране, изпълнение на статистически операции.
 |OJT - [https://docs.oracle.com/javase/tutorial/collections/streams/ Lesson: Aggregate Operations]
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/model/Labyrinth.java Labyrinth.java - method ''printStatistics()'']
 
 |}
