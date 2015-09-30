@@ -67,7 +67,7 @@
 |-
 |12
 |Програмна реализация на типични алгоритми за сортиране. Алгоритми и програмна реализация на методи за сортиране- selection, insertion и  counting сортиране. Оценки за ефективността на алгоритми  за сортиране.
-|JD - Chapter: Sorting; JD - Chapter: Sorting using Quicksort; ODS: Ch. 1.5:  Correctness, Time Complexity, and Space Complexity, Ch. 11.2.1: Counting Sort, 11.1.2: Quicksort
+|JD - Chapter: Sorting; JD - Chapter: Sorting using Quicksort; <br>ODS: Ch. 1.5:  Correctness, Time Complexity, and Space Complexity, Ch. 11.2.1: Counting Sort, 11.1.2: Quicksort
 
 |-
 |13
