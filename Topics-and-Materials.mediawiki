@@ -2,6 +2,10 @@
 '''Преподавател: Траян Илиев'''
 '''E-mail: t_iliev@ fmi.uni-sofia.bg'''
 
-{|
-|+=== Course Program - Topics and Materials
-|
+{| class="wikitable"
+|+ '''Course Program - Topics and Materials'''
+|-
+! No
+! Topic
+! Materials
+|- aaa
