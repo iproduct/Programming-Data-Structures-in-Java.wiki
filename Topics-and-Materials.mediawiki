@@ -72,22 +72,22 @@
 |-
 |13
 |Обработка на изключения. Класът Exception.  Try блок и приложението му. Прихващане и предаване на изключение. 
-|
+|TIJ3 - Ch9 : Error Handling with Exceptions
 
 |-
 |14
 |Потребителски дефинирани изключения с използване на наследственост. Приложения- assertions.
-|
+|TIJ3 - Ch9 : Error Handling with Exceptions
 
 |-
 |15
 |Файлове и потоци от данни. Клас File  и приложения. Създаване, четене и редактиране на файл с последователен достъп(InputStream/ OutputStream- буфериран и не- буфериран вход и изход, Reader/ Writer и аналогични класове.  
-|
+|TIJ3 - Ch12 : The Java I/O System
 
 |-
 |16
 |Serializable обекти. Създаване на повторно изпозваеми графични интерфейси- концепция и приложението й при обработка на файл. Диалогови прозорци за избор на файл.
-|
+|TIJ3 - Ch12 : The Java I/O System : Object serialization; TIJ3 - Ch14 : Creating Windows & Applets : File dialogs
 
 |-
 |17
