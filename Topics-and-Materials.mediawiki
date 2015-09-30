@@ -51,8 +51,8 @@
 
 |-
 |9
-|Създаване на графичен потребителски интерфейс. Моделиране и програмна реализация на потребителския интерфейс с NetBeans с използване на вътрешни и анонимни класове за обработка на събития.
-|
+|Създаване на графичен потребителски интерфейс. Моделиране и програмна реализация на потребителския интерфейс с ''Eclipse WindowBuilder плъгин'' с използване на вътрешни и анонимни класове за обработка на събития.
+|TIJ3 - Ch14 : Creating Windows & Applets; [https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/gui/LabyrinthView.java LabyrinthView.java - event methods]
 
 |-
 |10
