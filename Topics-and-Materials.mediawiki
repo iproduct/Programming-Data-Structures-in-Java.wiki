@@ -165,8 +165,8 @@ IPJ - Глава 17. Дървета и графи: Дървета;
 |Обхождане на граф в дълбочина (DFS). Топологично сортиране
 |IPJ - Глава 17. Глава 17. Дървета и графи: Графи; 
 <br>ODS - Ch.12: Graphs: 12.3.2 Depth-First Search; 
-<br>Wikipedia - [https://en.wikipedia.org/wiki/Topological_sorting Topological sorting]
-<br>[http://algs4.cs.princeton.edu/42digraph/ Robert Sedgewick and Kevin Wayne, Algorithms, 4th Edition: 4.2 Directed Graphs]
+<br>Wikipedia - [https://en.wikipedia.org/wiki/Topological_sorting Topological sorting];
+<br>[http://algs4.cs.princeton.edu/42digraph/ Robert Sedgewick and Kevin Wayne, Algorithms, 4th Edition: 4.2 Directed Graphs];
 <br>[https://sites.google.com/site/indy256/algo/topological_sorting Algorithms and Data Structures: DFS: Topological sorting]
 
 |-
