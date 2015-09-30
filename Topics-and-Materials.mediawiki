@@ -42,7 +42,7 @@
 |-
 |7
 |Ламбда изрази. Синтаксис и примери за приложения. Сравнение с анонимни класове.
-|
+|OJT: [https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html Lambda Expressions & Method References]
 
 |-
 |8
