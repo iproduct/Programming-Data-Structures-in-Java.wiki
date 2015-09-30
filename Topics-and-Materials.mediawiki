@@ -1,6 +1,6 @@
-== Course Program - Topics and Materials ==
+== Структури от данни  и програмиране ==
+=== Course Program - Topics and Materials ===
 
-=== Структури от данни  и програмиране ===
+'''Преподавател: Траян Илиев'''
+'''E-mail: t_iliev@ fmi.uni-sofia.bg'''
 
-==== Преподавател: Траян Илиев ==== 
-==== E-mail: t_iliev@ fmi.uni-sofia.bg ====
