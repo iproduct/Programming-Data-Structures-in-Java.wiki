@@ -156,14 +156,18 @@ IPJ - Глава 17. Дървета и графи: Дървета;
 |-
 |28
 |Граф. Представяне на граф чрез списъци на инцидентност. Обхождане на граф в ширина (BFS). Алгоритми за намиране на най-кратък път - като брой дъги и като сума от дължината на дъгите (алгоритъм на Dijkstra)
-|IPJ - Глава 17. Глава 17. Дървета и графи: Дървета; 
-<br>ODS - Ch.6: Binary Trees; 
-<br>JD - Chapters: Trees, Generic Tree, Comparing Objects, Binary Search Trees, Tree Traversals
+|IPJ - Глава 17. Глава 17. Дървета и графи: Графи; 
+<br>ODS - Ch.12: Graphs; 
+<br>[http://www.vogella.com/tutorials/JavaAlgorithmsDijkstra/article.html Dijkstra's shortest path algorithm in Java]
 
 |-
 |29
 |Обхождане на граф в дълбочина (DFS). Топологично сортиране
-|
+|IPJ - Глава 17. Глава 17. Дървета и графи: Графи; 
+<br>ODS - Ch.12: Graphs: 12.3.2 Depth-First Search; 
+<br>Wikipedia - [https://en.wikipedia.org/wiki/Topological_sorting Topological sorting]
+<br>[http://algs4.cs.princeton.edu/42digraph/ Robert Sedgewick and Kevin Wayne, Algorithms, 4th Edition: 4.2 Directed Graphs]
+<br>[https://sites.google.com/site/indy256/algo/topological_sorting Algorithms and Data Structures: DFS: Topological sorting]
 
 |-
 |30
