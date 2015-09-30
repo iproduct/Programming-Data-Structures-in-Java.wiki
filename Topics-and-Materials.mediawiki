@@ -42,12 +42,12 @@
 |-
 |7
 |Ламбда изрази. Синтаксис и примери за приложения. Сравнение с анонимни класове.
-|OJT: [https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html Lambda Expressions & Method References]
+|OJT: [https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html Lambda Expressions]
 
 |-
 |8
 |Функционални интерфейси. Въведение към сродени типове (generics). Стандартни функционални интерфейс и приложенията им. Рефериране на методи. 
-|
+|OJT: [https://docs.oracle.com/javase/tutorial/java/javaOO/methodreferences.html Method References]; [https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/model/Labyrinth.java Labyrinth.java - method ''printStatistics()'']
 
 |-
 |9
