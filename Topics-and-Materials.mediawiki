@@ -15,7 +15,7 @@
 
 |-
 |2
-|Съвъкупности от данни  (collections). Клас Arrays, interface Collection и class Collections.  Използване на интерфейс  Iterator.  Примери за списъци - класове ArrayList и LinkedList. 
+|Съвкупности от данни  (collections). Клас Arrays, interface Collection и class Collections.  Използване на интерфейс  Iterator.  Примери за списъци - класове ArrayList и LinkedList. 
 |TIJ3 - Ch.11: Collections of Objects
 <br>TIJ4 - Chapter: Holding Your Objects
 
@@ -41,8 +41,8 @@
 
 |-
 |6
-|Обработка на събития с вътрешни и анонимни класове (closure , callback конструкции). Програмиране на събития с използване на вътрешни и анонимни класове. Обработка на събития породени от мишка и клавиатура. 
-|TIJ3 - Ch14 : Creating Windows & Applets : The Swing event model; [https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/wumpus_game wumpus_game project]
+|Създаване на графичен потребителски интерфейс. Обработка на събития с вътрешни и анонимни класове (closure , callback конструкции). Програмиране на събития с използване на вътрешни и анонимни класове. Обработка на събития породени от мишка и клавиатура. 
+|TIJ3 - Ch14 : Creating Windows & Applets : The Swing event model; <br> [https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/wumpus_game wumpus_game project]
 
 
 |-
@@ -58,7 +58,7 @@
 
 |-
 |9
-|Създаване на графичен потребителски интерфейс. Model- View- Controller  модел за изграждане на приложения. Примери за приложение на MVC модела. Моделиране и програмна реализация на потребителския интерфейс с ''Eclipse WindowBuilder плъгин'' с използване на вътрешни и анонимни класове за обработка на събития.
+|Model- View- Controller  модел за изграждане на приложения. Примери за приложение на MVC модела. Моделиране и програмна реализация на потребителския интерфейс с ''Eclipse WindowBuilder плъгин'' с използване на вътрешни и анонимни класове за обработка на събития.
 |TIJ3 - Ch14 : Creating Windows & Applets; [https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/gui/LabyrinthView.java LabyrinthView.java]
 <br>Wikipedia - [https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller Model–view–controller];<br> [https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/wumpus_game wumpus_game MVC project]
 
