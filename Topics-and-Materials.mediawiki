@@ -22,7 +22,7 @@
 
 |-
 |3
-|Алгоритми и програмна реализация използващи съвъкупности от данни- sort, shuffle, reverse, fill, copy, max, min, binarySearch, frequency  и други.
+|Алгоритми и програмна реализация използващи съвкупности от данни- sort, shuffle, reverse, fill, copy, max, min, binarySearch, frequency  и други.
 |TIJ3 - Ch.11: Collections of Objects
 <br>TIJ4 - Chapter: Holding Your Objects
 
