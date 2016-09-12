@@ -41,67 +41,58 @@
 
 |-
 |6
-|
-|TIJ3 - Ch14 : Creating Windows & Applets : The Swing event model
-
-|-
-|7
 |Обработка на събития с вътрешни и анонимни класове (closure , callback конструкции). Програмиране на събития с използване на вътрешни и анонимни класове. Обработка на събития породени от мишка и клавиатура. 
 |TIJ3 - Ch14 : Creating Windows & Applets : The Swing event model; [https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/wumpus_game wumpus_game project]
 
 
 |-
-|6
+|7
 |Ламбда изрази. Синтаксис и примери за приложения. Сравнение с анонимни класове.
 |OJT - [https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html Lambda Expressions]
 
 |-
-|7
+|8
 |Функционални интерфейси. Въведение към сродени типове (generics). Стандартни функционални интерфейс и приложенията им. Рефериране на методи. 
 |OJT - [https://docs.oracle.com/javase/tutorial/java/javaOO/methodreferences.html Method References]; <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/model/Labyrinth.java Labyrinth.java - method ''printStatistics()'']; 
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/gui/LabyrinthView.java LabyrinthView.java - event methods]
 
 |-
-|8
-|Създаване на графичен потребителски интерфейс. Моделиране и програмна реализация на потребителския интерфейс с ''Eclipse WindowBuilder плъгин'' с използване на вътрешни и анонимни класове за обработка на събития.
+|9
+|Създаване на графичен потребителски интерфейс. Model- View- Controller  модел за изграждане на приложения. Примери за приложение на MVC модела. Моделиране и програмна реализация на потребителския интерфейс с ''Eclipse WindowBuilder плъгин'' с използване на вътрешни и анонимни класове за обработка на събития.
 |TIJ3 - Ch14 : Creating Windows & Applets; [https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/gui/LabyrinthView.java LabyrinthView.java]
+<br>Wikipedia - [https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller Model–view–controller];<br> [https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/wumpus_game wumpus_game MVC project]
 
 |-
-|9
+|10
 |Низове, символи и регулярни изрази- класове String, Character, StringBuilder и StringTokenizer. 
 |TIJ4 - Chapter: Strings
 
 |-
-|10
+|11
 |Създаване на шаблони и обработка на регулярни изрази class Pattern, class Matcher. Проверка за валидност на потребителския вход.
 |TIJ4 - Chapter: Strings : Regular expressions
 
 |-
-|11
+|12
 |Програмна реализация на типични алгоритми за сортиране. Алгоритми и програмна реализация на методи за сортиране- selection, insertion и  counting сортиране. Оценки за ефективността на алгоритми  за сортиране.
 |JD - Chapter: Sorting; JD - Chapter: Sorting using Quicksort; 
 <br>ODS - 1.5:  Correctness, Time Complexity, and Space Complexity; 11.2.1: Counting Sort; 11.1.2: Quicksort; <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/simple_examples/src/sorting/SimpleSortingDemo.java SimpleSortingDemo.java];
 <br>Глава 19. Структури от данни – съпоставка и препоръки: Сложност на алгоритъм
 
 |-
-|12
+|13
 |Обработка на изключения. Класът Exception.  Try блок и приложението му. Прихващане и предаване на изключение. Потребителски дефинирани изключения с използване на наследяване.
 |TIJ3 - Ch9 : Error Handling with Exceptions
 
 |-
-|13
+|14
 |Файлове и потоци от данни. Клас File  и приложения. Създаване, четене и редактиране на файл с последователен достъп(InputStream/ OutputStream- буфериран и не- буфериран вход и изход, Reader/ Writer и аналогични класове.  
 |TIJ3 - Ch12 : The Java I/O System
 
 |-
-|14
+|15
 |Serializable обекти. Създаване на повторно изпозваеми графични интерфейси- концепция и приложението й при обработка на файл. Диалогови прозорци за избор на файл.
 |TIJ3 - Ch12 : The Java I/O System : Object serialization; TIJ3 - Ch14 : Creating Windows & Applets : File dialogs
-
-|-
-|15
-|Model- View- Controller  модел за изграждане на приложения. Примери за приложение на MVC модела. 
-|Wikipedia - [https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller Model–view–controller];<br> TIJ3 - Ch14 : Creating Windows & Applets;<br> [https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/wumpus_game wumpus_game MVC project]
 
 |-
 |16
