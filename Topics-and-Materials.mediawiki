@@ -159,26 +159,19 @@
 
 |-
 |26
-|Пораждане на методи (generics).  Пораждащи методи- приложения и особености при компилиране. Презареждане (overloading) на пораждащ метод.
+|Пораждане на класове и методи (generics).  Пораждащи методи- приложения и особености при компилиране. Презареждане (overloading) на пораждащ метод. Пораждане на  класове. Първичен (raw) вид на пораждащ клас. Шаблони (неявни аргументи, wildcards) за тип в методи които използват аргументи.
 |OJT - [https://docs.oracle.com/javase/tutorial/java/generics/ Lesson: Generics (Updated)]
 <br>TIJ4 - Chapter: Generics
 
 |-
 |27
-|Пораждане на  класове (generics). Първичен (raw) вид на пораждащ клас. Шаблони (неявни аргументи, wildcards) за тип в методи които използват аргументи. 
-|OJT - [https://docs.oracle.com/javase/tutorial/java/generics/ Lesson: Generics (Updated)]
-<br>TIJ4 - Chapter: Generics
-
-
-|-
-|28
 |Приложения на параметризирани класове и методи. Основни операции върху двоично дърво. Heap, Priority queue и  HeapSort - алгоритми и програмна реализация с параметри за тип.
 |ODS - Ch.10: Heaps;
 <br>Глава 19. Структури от данни – съпоставка и препоръки: Приоритетна опашка (PriorityQueue);
 <br>ODS - Ch.10: Graphs: 11.1.3 Heap Sort
 
 |-
-|32
+|28
 |Streams приложен потребителски интерфейс за изпълнение на комплексни операции към колекции от данни с методите на функционалното програмиране. Основни междинни и крайни операции. Приложение с Ламбда изрази при филтриране, проектиране, сортиран и редуциране, изпълнение на статистически операции.
 |OJT - [https://docs.oracle.com/javase/tutorial/collections/streams/ Lesson: Aggregate Operations]
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/model/Labyrinth.java Labyrinth.java - method ''printStatistics()'']
