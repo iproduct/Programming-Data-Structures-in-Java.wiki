@@ -17,7 +17,7 @@
 
 |-
 |2
-|Използване на стандартни помощни методи на класа Arrays за работа с масиви: sort, reverse, fill, copy, max, min, binarySearch и др.
+|Използване на стандартни помощни методи на класа Arrays за работа с масиви: sort, reverse, fill, copy, max, min, binarySearch и др. Реализация на интерфейси Comparator и Comparable.
 |TIJ3 - Ch11 : Collections of Objects
 
 |-
