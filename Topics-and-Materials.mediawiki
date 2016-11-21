@@ -8,11 +8,124 @@
 ! No
 ! Topic
 ! Materials
+
 |- 
 |1
 |Масиви- едномерни и многомерни. Дефиниция и типични проложения- програмна реализация на алгоритми с приложения на масиви. 
 |IPJ - Глава 7. Масиви; 
 <br>TIJ3 - Ch4 : Initialization & Cleanup : Array initialization
+
+|2
+|Използване на стандартни помощни методи на класа Arrays за работа с масиви: sort, reverse, fill, copy, max, min, binarySearch и др.
+|TIJ3 - Ch11 : Collections of Objects
+
+|-
+|3
+|Низове, символи и обработка на символни данни- класове String, Character, StringBuilder и StringTokenizer. 
+Вход от клавиатура и валидиране на данните. Извеждане на форматирани данни.
+|TIJ4 - Chapter: Strings
+
+|-
+|4
+|Структуриране на данни с enum типове данни- програмна реализация на алгоритми с приложения на enum типове данни.
+|TIJ4 - Chapter: Enumerated Types
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/address-book Address Book project]
+
+|-
+|5
+|Обработка на изключения. Класът Exception.  Try блок и приложението му. Прихващане и предаване на изключение. Потребителски дефинирани изключения с използване на наследяване.
+|IPJ - Глава 12. Обработка на изключения
+<br>TIJ3 - Ch9 : Error Handling with Exceptions
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/address-book Address Book project]
+
+|-
+|6
+|Програмна реализация на типични алгоритми за сортиране. Алгоритми и програмна реализация на методи за сортиране - selection, insertion и  counting сортиране. Оценки за ефективността на алгоритми  за сортиране.
+|IPJ - Глава 19. Структури от данни – съпоставка и препоръки: Сложност на алгоритъм
+<br>JD - Chapter: Sorting;
+<br>ODS - 1.5:  Correctness, Time Complexity, and Space Complexity; 11.2.1: Counting Sort; 
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/simple_examples/src/sorting/SimpleSortingDemo.java SimpleSortingDemo.java];
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/arrays01/src/examples/Sorting.java Sorting.java];
+
+|-
+|7
+|Рекурсия. Примери за илюстриране на концепцията. Пресмятане на рекурсивни функции - редица на Фибоначи. Рекурсия и стек на извиканите методи. Рекурсия и итерация. Приложения на рекурсия - алгоритми за сортиране сортиране - quick sort.
+|IPJ - Глава 2. Примитивни типове и променливи; <br>IPJ - Глава 10. Рекурсия; 
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/recursion - recursion project (Fibonacci, Quicksort)]
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/simple_examples/src/sorting/SimpleSortingDemo.java SimpleSortingDemo.java - qsort]
+
+|-
+|8
+|Параметризирани класове и методи (generics). Практическо използване на параметризирани (generic) типове данни. Реализация на собствени параметризирани класове.
+|OJT - [https://docs.oracle.com/javase/tutorial/java/generics/ Lesson: Generics (Updated)]
+<br>TIJ4 - Chapter: Generics
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/lists lists project]
+
+|-
+|9
+|Класически типове данни - свързани списъци (linked lists). Видове. Дефиниция. Свързани списъци - типични алгоритми и програмна реализация.
+|IPJ - Глава 16. Линейни структури от данни; <br> ODS - Chapter 3: Linked Lists; <br>JD - Chapter: Linked Lists
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/lists lists project]
+
+|-
+|10
+|Класически типове данни- стек (stack) Видове. Дефиниция
+|IPJ - Глава 16. Линейни структури от данни: Стек; <br>ODS - Ch.2.1: ArrayStack: Fast Stack Operations Using an Array; <br>JD - Chapter: Array Stack
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/lists lists project]
+
+|-
+|11
+|Създаване на шаблони и обработка на регулярни изрази class Pattern, class Matcher. Разделяне на израз на лексеми.
+|TIJ4 - Chapter: Strings : Regular expressions
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/lists/src/stack/ReversePolishNotationCalculator.java lists project - ReversePolishNotationCalculator.java]
+
+|-
+|12
+|Приложение на стек за анализ и пресмятане на ариметичен израз представен в обратен полски запис.  Представяне на аритметичен израз в обратен полски запис - Shunting-yard algorithm (Dijkstra)
+|IPJ - Глава 24.Примерен изпит по програмиране : Задача 3: Аритметичен израз; <br>Wikipedia - [https://en.wikipedia.org/wiki/Reverse_Polish_notation Reverse Polish notation]; <br>[http://technologyconversations.com/2014/03/28/java-8-tutorial-through-katas-reverse-polish-notation-medium/ Java 8 Tutorial Through Katas: Reverse Polish Notation]
+<br>[http://trevore.com/post/making-reverse-polish-notation-calculator The making of a Reverse Polish Notation calculator]; 
+<br>[https://github.com/Chang-Hu/Algorithm-Practice/blob/master/Evaluate%20Reverse%20Polish%20Notation.java Chang-Hu/Algorithm-Practice/Evaluate Reverse Polish Notation.java]
+<br>[https://en.wikipedia.org/wiki/Shunting-yard_algorithm Shunting-yard algorithm (Dijkstra) in Wikipedia]; 
+
+|-
+|13
+|Класически типове данни- опашки (queues) Видове, дефиниция, типични алгоритми и програмна реализация.
+|IPJ - Глава 16. Линейни структури от данни: Опашка; 
+<br>ODS - Ch.2.3: ArrayQueue: An Array-Based Queue; 
+<br>JD - Chapter: Array Queues
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/lists lists project]
+
+|-
+|14
+|Класически типове данни-  дървета (trees). Видове, дефиниция, типични алгоритми и програмна реализация. Двоични дървета за търсене. Типични алгоритми - обхождане на двоично дърво за търсене - preorder, inorder и postorder. Обхождане в дълбочина (DFS). Обхождане в ширина (BFS). Търсене на върхове с опредени  свойства, отпечатване и др.
+|IPJ - Глава 17. Дървета и графи: Дървета; 
+<br>ODS - Ch.6: Binary Trees; 
+<br>JD - Chapters: Trees, Generic Tree, Comparing Objects, Binary Search Trees, Tree Traversals
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/trees trees project]
+
+|-
+|15
+|Граф. Начини за представяне на граф. Практическа реализация на граф с представяне чрез списъци на съседство. Обхождане в ширина (BFS), най-кратък път в граф.
+|IPJ - Глава 17. Дървета и графи: Графи; 
+<br>ODS - Ch.12: Graphs; 
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/graphs graphs project]
+<br>[http://www.vogella.com/tutorials/JavaAlgorithmsDijkstra/article.html Dijkstra's shortest path algorithm in Java]
+
+|-
+|16
+|Използване на стандартни Java библиотеки и класове за работа със съвкупности от данни  (Collections) - списъци, множества и асоциативни списъци (Maps) в Java: List, ArrayList, LinkedList, Set, HashSet, TreeSet, Map, HashMap, TreeMap.
+|TIJ3 - Ch.11: Collections of Objects
+<br>TIJ4 - Chapter: Holding Your Objects
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/address-book Address Book project]
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/graphs graphs project]
+
+
+
+<!--
+|3
+|Вход от клавиатура и валидиране на данните. 
+|IPJ - Глава 7. Масиви; 
+<br>TIJ3 - Ch11 : Collections of Objects
 
 |-
 |2
@@ -26,26 +139,21 @@
 |TIJ3 - Ch.11: Collections of Objects
 <br>TIJ4 - Chapter: Holding Your Objects
 
-
 |-
 |4
 |Структури от данни- множества (Set)  и карти (Map)  и приложения. Хеш-таблици и множества (класове HashSet и HashMap). Алгоритми с изполване на множества и асоциативни списъци.
 |TIJ3 - Ch.11: Collections of Objects
 <br>TIJ4 - Chapter: Holding Your Objects
 
-
-
 |-
 |5
 |Структуриране на данни с enum типове данни- програмна реализация на алгоритми с приложения на enum типове данни.
 |TIJ4 - Chapter: Enumerated Types
 
-<!--
 |-
 |6
 |Създаване на графичен потребителски интерфейс. Обработка на събития с вътрешни и анонимни класове (closure , callback конструкции). Програмиране на събития с използване на вътрешни и анонимни класове. Обработка на събития породени от мишка и клавиатура. 
 |TIJ3 - Ch14 : Creating Windows & Applets : The Swing event model; <br> [https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/wumpus_game wumpus_game project]
-
 
 |-
 |7
@@ -63,7 +171,6 @@
 |Model- View- Controller  модел за изграждане на приложения. Примери за приложение на MVC модела. Моделиране и програмна реализация на потребителския интерфейс с ''Eclipse WindowBuilder плъгин'' с използване на вътрешни и анонимни класове за обработка на събития.
 |TIJ3 - Ch14 : Creating Windows & Applets; [https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/gui/LabyrinthView.java LabyrinthView.java]
 <br>Wikipedia - [https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller Model–view–controller];<br> [https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/wumpus_game wumpus_game MVC project]
--->
 
 |-
 |10
@@ -101,6 +208,7 @@
 |16
 |Файлове с произволен достъп. Oбработка на файл с произволен достъп- методи за четене и писане, метод seek().
 |TIJ3 - Ch12 : The Java I/O System : Typical uses of I/O streams : 6. Reading/writing random access files
+
 
 |-
 |17
@@ -178,5 +286,6 @@
 |Streams приложен потребителски интерфейс за изпълнение на комплексни операции към колекции от данни с методите на функционалното програмиране. Основни междинни и крайни операции. Приложение с Ламбда изрази при филтриране, проектиране, сортиране и редуциране, изпълнение на статистически операции.
 |OJT - [https://docs.oracle.com/javase/tutorial/collections/streams/ Lesson: Aggregate Operations]
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/model/Labyrinth.java Labyrinth.java - method ''printStatistics()'']
+-->
 
 |}
