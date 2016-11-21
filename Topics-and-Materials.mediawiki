@@ -19,7 +19,6 @@
 |Използване на стандартни помощни методи на класа Arrays за работа с масиви: sort, reverse, fill, copy, max, min, binarySearch и др.
 |TIJ3 - Ch11 : Collections of Objects
 
-|-
 |3
 |Низове, символи и обработка на символни данни- класове String, Character, StringBuilder и StringTokenizer. 
 Вход от клавиатура и валидиране на данните. Извеждане на форматирани данни.
