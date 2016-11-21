@@ -40,6 +40,7 @@
 |Структуриране на данни с enum типове данни- програмна реализация на алгоритми с приложения на enum типове данни.
 |TIJ4 - Chapter: Enumerated Types
 
+<!--
 |-
 |6
 |Създаване на графичен потребителски интерфейс. Обработка на събития с вътрешни и анонимни класове (closure , callback конструкции). Програмиране на събития с използване на вътрешни и анонимни класове. Обработка на събития породени от мишка и клавиатура. 
@@ -62,6 +63,7 @@
 |Model- View- Controller  модел за изграждане на приложения. Примери за приложение на MVC модела. Моделиране и програмна реализация на потребителския интерфейс с ''Eclipse WindowBuilder плъгин'' с използване на вътрешни и анонимни класове за обработка на събития.
 |TIJ3 - Ch14 : Creating Windows & Applets; [https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/wumpus_game/src/wumpus/gui/LabyrinthView.java LabyrinthView.java]
 <br>Wikipedia - [https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller Model–view–controller];<br> [https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/wumpus_game wumpus_game MVC project]
+-->
 
 |-
 |10
