@@ -71,7 +71,7 @@
 
 |-
 |10
-|Класически типове данни- стек (stack). Дефиниция. Програмен стек. Практическа реализация със свързан списък.
+|Класически типове данни- стек (stack). Дефиниция. Програмен стек. Практическа реализация на стек със свързан списък.
 |IPJ - Глава 16. Линейни структури от данни: Стек; <br>ODS - Ch.2.1: ArrayStack: Fast Stack Operations Using an Array; <br>JD - Chapter: Array Stack
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/lists lists project]
 
