@@ -86,6 +86,7 @@
 |10
 |Класически типове данни- стек (stack). Дефиниция. Програмен стек. Практическа реализация на стек със свързан списък.
 |[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Presentation: Arrays, Generics, Containers, Exceptions, Enums, Novelties in Java [PPT]]
+<br>[http://iproduct.org/wp-content/uploads/2018/11/Programming_In_Java_2_short.pdf Presentation: Data Types and Language Constructions in Java [PPT]]
 <br>IPJ - Глава 16. Линейни структури от данни: Стек; <br>ODS - Ch.2.1: ArrayStack: Fast Stack Operations Using an Array; <br>JD - Chapter: Array Stack
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/lists-lab1 lists-lab1 project]
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/lists lists project]
