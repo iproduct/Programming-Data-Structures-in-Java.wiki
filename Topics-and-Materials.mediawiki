@@ -44,8 +44,8 @@
 |5
 |Обработка на изключения. Класът Exception.  Try блок и приложението му. Прихващане и предаване на изключение. Потребителски дефинирани изключения с използване на наследяване.
 |IPJ - Глава 12. Обработка на изключения
-<br>TIJ3 - Ch9 : Error Handling with Exceptions
-<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/address-book Address Book project]
+<br>TIJ3 - Chapter: Error Handling with Exceptions
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/address-book-lab1 address-book-lab1 project]
 
 |-
 |6
