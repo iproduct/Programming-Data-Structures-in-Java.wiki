@@ -37,7 +37,7 @@
 |4
 |Структуриране на данни с enum типове данни- програмна реализация на алгоритми с приложения на enum типове данни.
 |TIJ4 - Chapter: Enumerated Types
-<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/address-book Address Book project]
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/TicTacToe-lab1 TicTacToe-lab1 project]
 
 |-
 |5
