@@ -13,7 +13,7 @@
 |1
 |Масиви- едномерни и многомерни. Дефиниция и типични проложения- програмна реализация на алгоритми с приложения на масиви. 
 |IPJ - Глава 7. Масиви; 
-<br>TIJ3 - Ch4 : Initialization & Cleanup : Array initialization
+<br>TIJ4 - Initialization & Cleanup : Array initialization
 <br>[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Presentation: Arrays, Generics, Containers, Exceptions, Enums, Novelties in Java [PPT]]
 
 |-
