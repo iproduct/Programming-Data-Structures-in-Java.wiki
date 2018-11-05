@@ -43,7 +43,7 @@
 |-
 |5
 |Създаване на шаблони и обработка на регулярни изрази class Pattern, class Matcher. Разделяне на израз на лексеми.
-|[http://iproduct.org/wp-content/uploads/2018/11/Programming_In_Java_2_short.pdf Presentation: Data Types and Language Constructions in Java [PPT] - slides 30-31]
+|[http://iproduct.org/wp-content/uploads/2018/11/Programming_In_Java_2_short.pdf Presentation: Data Types and Language Constructions in Java [PPT] - slides 30-32]
 <br>TIJ4 - Chapter: Strings : Regular expressions
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/address-book-lab1 address-book-lab1 project]
 
