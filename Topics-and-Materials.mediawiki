@@ -67,8 +67,11 @@
 |-
 |8
 |Параметризирани класове и методи (generics). Практическо използване на параметризирани (generic) типове данни. Реализация на собствени параметризирани класове.
-|OJT - [https://docs.oracle.com/javase/tutorial/java/generics/ Lesson: Generics (Updated)]
+|<br>[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Presentation: Arrays, Generics, Containers, Exceptions, Enums, Novelties in Java [PPT]]
+OJT - [https://docs.oracle.com/javase/tutorial/java/generics/ Lesson: Generics (Updated)]
 <br>TIJ4 - Chapter: Generics
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/address-book-lab1 address-book-lab1 project]
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/lists-lab1 lists-lab1 project]
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/lists lists project]
 
 |-
