@@ -66,16 +66,22 @@
 
 |-
 |8
+|Използване на стандартни Java библиотеки и класове за работа със съвкупности от данни  (Collections) - списъци, множества и асоциативни списъци (Maps) в Java: List, ArrayList, LinkedList, Set, HashSet, TreeSet, Map, HashMap, TreeMap.
+|[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Presentation: Arrays, Generics, Containers, Exceptions, Enums, Novelties in Java [PPT]]
+<br>TIJ4 - Chapter: Holding Your Objects
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/address-book-lab1 address-book-lab1 project]
+
+|-
+|9
 |Параметризирани класове и методи (generics). Практическо използване на параметризирани (generic) типове данни. Реализация на собствени параметризирани класове.
 |[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Presentation: Arrays, Generics, Containers, Exceptions, Enums, Novelties in Java [PPT]]
 <br>OJT - [https://docs.oracle.com/javase/tutorial/java/generics/ Lesson: Generics (Updated)]
 <br>TIJ4 - Chapter: Generics
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/address-book-lab1 address-book-lab1 project]
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/lists-lab1 lists-lab1 project]
-<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/lists lists project]
 
 |-
-|9
+|10
 |Класически типове данни - свързани списъци (linked lists). Видове. Дефиниция. Свързани списъци - типични алгоритми и програмна реализация.
 |[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Presentation: Arrays, Generics, Containers, Exceptions, Enums, Novelties in Java [PPT]]
 <br>IPJ - Глава 16. Линейни структури от данни; <br> ODS - Chapter 3: Linked Lists; <br>JD - Chapter: Linked Lists
@@ -83,7 +89,7 @@
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/lists lists project]
 
 |-
-|10
+|11
 |Класически типове данни- стек (stack). Дефиниция. Програмен стек. Практическа реализация на стек със свързан списък.
 |[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Presentation: Arrays, Generics, Containers, Exceptions, Enums, Novelties in Java [PPT]]
 <br>[http://iproduct.org/wp-content/uploads/2018/11/Programming_In_Java_2_short.pdf Presentation: Data Types and Language Constructions in Java [PPT]]
@@ -92,43 +98,31 @@
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/lists lists project]
 
 |-
-|11
+|12
 |Създаване на шаблони и обработка на регулярни изрази class Pattern, class Matcher. Разделяне на израз на лексеми.
 |TIJ4 - Chapter: Strings : Regular expressions
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/address-book-lab1 address-book-lab1 project]
 
 
 |-
-|12
+|13
 |Класически типове данни- опашки (queues) Видове, дефиниция, типични алгоритми и програмна реализация.
 |IPJ - Глава 16. Линейни структури от данни: Опашка; 
 <br>ODS - Ch.2.3: ArrayQueue: An Array-Based Queue; 
 <br>JD - Chapter: Array Queues
+[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Presentation: Arrays, Generics, Containers, Exceptions, Enums, Novelties in Java [PPT]]
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/lists-lab1 lists-lab1 project]
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/lists lists project]
 
 |-
-|13
+|14
 |Класически типове данни-  дървета (trees). Видове, дефиниция, типични алгоритми и програмна реализация. Двоични дървета за търсене. Типични алгоритми - обхождане на двоично дърво за търсене - preorder, inorder и postorder. Обхождане в дълбочина (DFS). Обхождане в ширина (BFS). Търсене на върхове с опредени  свойства, отпечатване и др.
 |IPJ - Глава 17. Дървета и графи: Дървета; 
 <br>ODS - Ch.6: Binary Trees; 
 <br>JD - Chapters: Trees, Generic Tree, Comparing Objects, Binary Search Trees, Tree Traversals
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/trees-lab1 trees-lab1 project]
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/trees trees project]
 
-|-
-|14
-|Граф. Начини за представяне на граф. Практическа реализация на граф с представяне чрез списъци на съседство. Обхождане в ширина (BFS), най-кратък път в граф.
-|IPJ - Глава 17. Дървета и графи: Графи; 
-<br>ODS - Ch.12: Graphs; 
-<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/graphs graphs project]
-<br>[http://www.vogella.com/tutorials/JavaAlgorithmsDijkstra/article.html Dijkstra's shortest path algorithm in Java]
-
-|-
-|15
-|Използване на стандартни Java библиотеки и класове за работа със съвкупности от данни  (Collections) - списъци, множества и асоциативни списъци (Maps) в Java: List, ArrayList, LinkedList, Set, HashSet, TreeSet, Map, HashMap, TreeMap.
-|TIJ3 - Ch.11: Collections of Objects
-<br>TIJ4 - Chapter: Holding Your Objects
-<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/address-book Address Book project]
-<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/graphs graphs project]
 
 
 
@@ -140,6 +134,16 @@
 <br>[http://trevore.com/post/making-reverse-polish-notation-calculator The making of a Reverse Polish Notation calculator]; 
 <br>[https://github.com/Chang-Hu/Algorithm-Practice/blob/master/Evaluate%20Reverse%20Polish%20Notation.java Chang-Hu/Algorithm-Practice/Evaluate Reverse Polish Notation.java]
 <br>[https://en.wikipedia.org/wiki/Shunting-yard_algorithm Shunting-yard algorithm (Dijkstra) in Wikipedia]; 
+
+|-
+|14
+|Граф. Начини за представяне на граф. Практическа реализация на граф с представяне чрез списъци на съседство. Обхождане в ширина (BFS), най-кратък път в граф.
+|IPJ - Глава 17. Дървета и графи: Графи; 
+<br>ODS - Ch.12: Graphs; 
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/graphs graphs project]
+<br>[http://www.vogella.com/tutorials/JavaAlgorithmsDijkstra/article.html Dijkstra's shortest path algorithm in Java]
+
+
 
 
 |3
