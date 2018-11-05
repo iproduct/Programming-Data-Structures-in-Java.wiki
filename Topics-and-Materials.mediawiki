@@ -13,14 +13,14 @@
 |1
 |Масиви- едномерни и многомерни. Дефиниция и типични проложения- програмна реализация на алгоритми с приложения на масиви. 
 |IPJ - Глава 7. Масиви; 
-<br>TIJ4 - Initialization & Cleanup : Array initialization
+<br>TIJ4 - Chapter: Initialization & Cleanup : Array initialization
 <br>[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Presentation: Arrays, Generics, Containers, Exceptions, Enums, Novelties in Java [PPT]]
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/arrays-lab1 arrays-lab1 project]
 
 |-
 |2
 |Използване на стандартни помощни методи на класа Arrays за работа с масиви: sort, reverse, fill, copy, max, min, binarySearch и др. Реализация на интерфейси Comparator и Comparable.
-|TIJ4 - Arrays;
+|TIJ4 - Chapter: Arrays;
 <br>[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Presentation: Arrays, Generics, Containers, Exceptions, Enums, Novelties in Java [PPT]]
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/address-book-lab1 address-book-lab1 project]
 
@@ -28,8 +28,10 @@
 |3
 |Низове, символи и обработка на символни данни- класове String, Character, StringBuilder и StringTokenizer. 
 Вход от клавиатура и валидиране на данните. Извеждане на форматирани данни.
-|TIJ4 - Chapter: Strings
+|TIJ4 - Chapter: Strings;
 <br>IPJ - Глава 13. Символни низове
+<br>[http://iproduct.org/wp-content/uploads/2018/11/Programming_In_Java_2_short.pdf Presentation: Data Types and Language Constructions in Java [PPT] - slides 28-29]
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/address-book-lab1 address-book-lab1 project]
 
 |-
 |4
