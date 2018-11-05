@@ -53,6 +53,7 @@
 |IPJ - Глава 19. Структури от данни – съпоставка и препоръки: Сложност на алгоритъм
 <br>JD - Chapter: Sorting;
 <br>ODS - 1.5:  Correctness, Time Complexity, and Space Complexity; 11.2.1: Counting Sort; 
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/arrays-lab1/src/arrays/ArrayOperationsDemo.java ArrayOperationsDemo.java];
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/simple_examples/src/sorting/SimpleSortingDemo.java SimpleSortingDemo.java];
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/arrays01/src/examples/Sorting.java Sorting.java];
 
