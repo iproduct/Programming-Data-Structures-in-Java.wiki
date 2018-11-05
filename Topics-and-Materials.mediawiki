@@ -15,11 +15,15 @@
 |IPJ - Глава 7. Масиви; 
 <br>TIJ4 - Initialization & Cleanup : Array initialization
 <br>[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Presentation: Arrays, Generics, Containers, Exceptions, Enums, Novelties in Java [PPT]]
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/arrays-lab1 arrays-lab1 project]
 
 |-
 |2
 |Използване на стандартни помощни методи на класа Arrays за работа с масиви: sort, reverse, fill, copy, max, min, binarySearch и др. Реализация на интерфейси Comparator и Comparable.
-|TIJ3 - Ch11 : Collections of Objects
+|TIJ4 - Arrays;
+<br>IPJ - Глава 17. Дървета и графи: Сравнимост между обекти в Java;
+<br>[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Presentation: Arrays, Generics, Containers, Exceptions, Enums, Novelties in Java [PPT]]
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/address-book-lab1 address-book-lab1 project]
 
 |-
 |3
