@@ -56,13 +56,20 @@
 
 |-
 |7
+|Java IO: Работа с файлове. Използване на клас File за работа с файлове и директории - основни операции. Отпечатване на съдържанието на директория. Входни и изходни потоци - класове InputStream, OutputStream и техните наследници. Символен вход изход - класове Reader, Writer и техните наследници. Декориращи входни и изходни потоци. Обработка на изключения при файлов вход-изход. 
+|IPJ - Глава 12. Обработка на изключения
+<br>TIJ4 - Chapter: Error Handling with Exceptions
+<br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/address-book-lab1 address-book-lab1 project]
+
+|-
+|8
 |Използване на стандартни Java библиотеки и класове за работа със съвкупности от данни  (Collections) - списъци, множества и асоциативни списъци (Maps) в Java: List, ArrayList, LinkedList, Set, HashSet, TreeSet, Map, HashMap, TreeMap.
 |[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Presentation: Arrays, Generics, Containers, Exceptions, Enums, Novelties in Java [PPT]]
 <br>TIJ4 - Chapter: Holding Your Objects
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/address-book-lab1 address-book-lab1 project]
 
 |-
-|8
+|9
 |Програмна реализация на типични алгоритми за сортиране. Алгоритми и програмна реализация на методи за сортиране - selection, bubble, insertion и  counting сортиране. Оценки за ефективността на алгоритми  за сортиране.
 |IPJ - Глава 19. Структури от данни – съпоставка и препоръки: Сложност на алгоритъм
 <br>JD - Chapter: Sorting;
@@ -72,14 +79,14 @@
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/arrays01/src/examples/Sorting.java Sorting.java];
 
 |-
-|9
+|10
 |Рекурсия. Примери за илюстриране на концепцията. Пресмятане на рекурсивни функции - редица на Фибоначи. Рекурсия и стек на извиканите методи. Рекурсия и итерация. Приложения на рекурсия - алгоритми за сортиране сортиране - quick sort.
 |IPJ - Глава 2. Примитивни типове и променливи; <br>IPJ - Глава 10. Рекурсия; 
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/recursion-lab1 - recursion-lab1 project (Fibonacci, Quicksort)]
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/simple_examples/src/sorting/SimpleSortingDemo.java SimpleSortingDemo.java - qsort]
 
 |-
-|10
+|11
 |Параметризирани класове и методи (generics). Практическо използване на параметризирани (generic) типове данни. Реализация на собствени параметризирани класове.
 |[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Presentation: Arrays, Generics, Containers, Exceptions, Enums, Novelties in Java [PPT]]
 <br>OJT - [https://docs.oracle.com/javase/tutorial/java/generics/ Lesson: Generics (Updated)]
@@ -88,7 +95,7 @@
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/lists-lab1 lists-lab1 project]
 
 |-
-|11
+|12
 |Класически типове данни - свързани списъци (linked lists). Видове. Дефиниция. Свързани списъци - типични алгоритми и програмна реализация.
 |[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Presentation: Arrays, Generics, Containers, Exceptions, Enums, Novelties in Java [PPT]]
 <br>IPJ - Глава 16. Линейни структури от данни; <br> ODS - Chapter 3: Linked Lists; <br>JD - Chapter: Linked Lists
@@ -96,7 +103,7 @@
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/lists lists project]
 
 |-
-|12
+|13
 |Класически типове данни- стек (stack). Дефиниция. Програмен стек. Практическа реализация на стек със свързан списък.
 |[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Presentation: Arrays, Generics, Containers, Exceptions, Enums, Novelties in Java [PPT]]
 <br>[http://iproduct.org/wp-content/uploads/2018/11/Programming_In_Java_2_short.pdf Presentation: Data Types and Language Constructions in Java [PPT]]
@@ -105,7 +112,7 @@
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/lists lists project]
 
 |-
-|13
+|14
 |Класически типове данни- опашки (queues) Видове, дефиниция, типични алгоритми и програмна реализация.
 |IPJ - Глава 16. Линейни структури от данни: Опашка; 
 <br>ODS - Ch.2.3: ArrayQueue: An Array-Based Queue; 
@@ -115,7 +122,7 @@
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/lists lists project]
 
 |-
-|14
+|15
 |Класически типове данни-  дървета (trees). Видове, дефиниция, типични алгоритми и програмна реализация. Двоични дървета за търсене. Типични алгоритми - обхождане на двоично дърво за търсене - preorder, inorder и postorder. Обхождане в дълбочина (DFS). Обхождане в ширина (BFS). Търсене на върхове с опредени  свойства, отпечатване и др.
 |IPJ - Глава 17. Дървета и графи: Дървета; 
 <br>ODS - Ch.6: Binary Trees; 
