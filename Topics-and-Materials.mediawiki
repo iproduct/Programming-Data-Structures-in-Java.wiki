@@ -55,15 +55,15 @@
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/address-book-lab1 address-book-lab1 project]
 
 |-
-|9
+|7
 |Използване на стандартни Java библиотеки и класове за работа със съвкупности от данни  (Collections) - списъци, множества и асоциативни списъци (Maps) в Java: List, ArrayList, LinkedList, Set, HashSet, TreeSet, Map, HashMap, TreeMap.
 |[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Presentation: Arrays, Generics, Containers, Exceptions, Enums, Novelties in Java [PPT]]
 <br>TIJ4 - Chapter: Holding Your Objects
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/address-book-lab1 address-book-lab1 project]
 
 |-
-|7
-|Програмна реализация на типични алгоритми за сортиране. Алгоритми и програмна реализация на методи за сортиране - selection, insertion и  counting сортиране. Оценки за ефективността на алгоритми  за сортиране.
+|8
+|Програмна реализация на типични алгоритми за сортиране. Алгоритми и програмна реализация на методи за сортиране - selection, bubble, insertion и  counting сортиране. Оценки за ефективността на алгоритми  за сортиране.
 |IPJ - Глава 19. Структури от данни – съпоставка и препоръки: Сложност на алгоритъм
 <br>JD - Chapter: Sorting;
 <br>ODS - 1.5:  Correctness, Time Complexity, and Space Complexity; 11.2.1: Counting Sort; 
@@ -72,7 +72,7 @@
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/arrays01/src/examples/Sorting.java Sorting.java];
 
 |-
-|8
+|9
 |Рекурсия. Примери за илюстриране на концепцията. Пресмятане на рекурсивни функции - редица на Фибоначи. Рекурсия и стек на извиканите методи. Рекурсия и итерация. Приложения на рекурсия - алгоритми за сортиране сортиране - quick sort.
 |IPJ - Глава 2. Примитивни типове и променливи; <br>IPJ - Глава 10. Рекурсия; 
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/recursion-lab1 - recursion-lab1 project (Fibonacci, Quicksort)]
