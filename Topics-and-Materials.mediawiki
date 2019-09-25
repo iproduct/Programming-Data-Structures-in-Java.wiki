@@ -80,7 +80,7 @@
 
 |-
 |10
-|Рекурсия. Примери за илюстриране на концепцията. Пресмятане на рекурсивни функции - редица на Фибоначи. Рекурсия и стек на извиканите методи. Рекурсия и итерация. Приложения на рекурсия - алгоритми за сортиране сортиране - quick sort.
+|Рекурсия. Примери за илюстриране на концепцията. Пресмятане на рекурсивни функции - N!, редица на Фибоначи. Рекурсия и стек на извиканите методи. Рекурсия и итерация. Приложения на рекурсия - алгоритми за сортиране сортиране - quick sort.
 |IPJ - Глава 2. Примитивни типове и променливи; <br>IPJ - Глава 10. Рекурсия; 
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/recursion-lab1 - recursion-lab1 project (Fibonacci, Quicksort)]
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/blob/master/simple_examples/src/sorting/SimpleSortingDemo.java SimpleSortingDemo.java - qsort]
