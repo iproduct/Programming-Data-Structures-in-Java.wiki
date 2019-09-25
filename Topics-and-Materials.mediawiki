@@ -19,7 +19,7 @@
 
 |-
 |2
-|Използване на стандартни помощни методи на класа Arrays за работа с масиви: sort, reverse, fill, copy, max, min, binarySearch и др. Реализация на интерфейси Comparator и Comparable.
+|Използване на стандартни помощни методи на класа Arrays за работа с масиви: sort, reverse, fill, copy, max, min, binarySearch и др. Реализация на интерфейси Comparator и Comparable. Анонимни и вътрешни класове и интерфейси в Java.
 |TIJ4 - Chapter: Arrays;
 <br>[http://iproduct.org/wp-content/uploads/2016/02/Programming_In_Java_4_short.pdf Presentation: Arrays, Generics, Containers, Exceptions, Enums, Novelties in Java [PPT]]
 <br>[https://github.com/iproduct/Programming-Data-Structures-in-Java/tree/master/address-book-lab1 address-book-lab1 project]
